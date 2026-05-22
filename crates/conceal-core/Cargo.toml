@@ -1,0 +1,14 @@
+[package]
+name = "conceal-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bytes = "1"
+serde = { version = "1", features = ["derive"] }
+hex = "0.4"
+sha3 = "0.12.0"
+conceal-crypto = { path = "../conceal-crypto" }
+
+[dev-dependencies]
+hex = "0.4"

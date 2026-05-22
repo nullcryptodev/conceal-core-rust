@@ -1,0 +1,22 @@
+[package]
+name = "conceal-daemon"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "conceald"
+path = "src/main.rs"
+
+[dependencies]
+conceal-p2p = { path = "../conceal-p2p" }
+conceal-core = { path = "../conceal-core" }
+conceal-storage = { path = "../conceal-storage" }
+conceal-crypto = { path = "../conceal-crypto" }
+tokio = { version = "1", features = ["full"] }
+bytes = "1"
+thiserror = "2"
+log = "0.4"
+env_logger = "0.11"
+hex = "0.4"
+rand = "0.8"
+conceal-rpc = { path = "../conceal-rpc" }

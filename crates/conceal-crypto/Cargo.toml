@@ -1,0 +1,10 @@
+[package]
+name = "conceal-crypto"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aes = "0.8"
+sha3 = "0.10"
+keccak = "0.1"
+hex = "0.4"

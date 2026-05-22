@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/conceal-p2p",
+    "crates/conceal-core",
+    "crates/conceal-sync",
+    "crates/conceal-storage",
+    "crates/conceal-daemon",
+    "crates/conceal-rpc",
+    "crates/conceal-crypto",
+]

@@ -1,0 +1,13 @@
+[package]
+name = "conceal-sync"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+conceal-p2p = { path = "../conceal-p2p" }
+conceal-core = { path = "../conceal-core" }
+tokio = { version = "1", features = ["net", "io-util", "macros", "rt", "time"] }
+bytes = "1"
+rand = "0.8"
+thiserror = "2"
+log = "0.4"
